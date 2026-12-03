@@ -1,6 +1,7 @@
 # 规则名称: Blizzard
-# 规则统计: 3
+# 规则统计: 4
 
 DOMAIN-SUFFIX,battle.net
 DOMAIN-SUFFIX,battlenet.com
 DOMAIN-SUFFIX,blizzard.com
+DOMAIN-SUFFIX,blizzard.net
