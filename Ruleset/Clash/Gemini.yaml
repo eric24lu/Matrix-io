@@ -1,10 +1,9 @@
 # 规则名称: Gemini
-# 规则统计: 14
+# 规则统计: 13
 
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
-  - DOMAIN,gemini-api-docs-mcp.dev
   - DOMAIN,makersuite.google.com
   - DOMAIN-SUFFIX,apis.google.com
   - DOMAIN-SUFFIX,bard.google.com
